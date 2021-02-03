@@ -1,1 +1,2 @@
-Сайдбар
+AMBITION
+discord.gg/g8RmTmDGcG
