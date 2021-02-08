@@ -8,6 +8,14 @@
 
 `Аргументы по умолчанию идут слева - направо`
 
+[Full Tree](https://github.com/Titanovsky/architecture-of-ambition/tree/master/garrysmod/addons/kernel/lua/libs/ui/gui)
+
+[GUI SDK](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_a_gui_sdk.lua)
+
+[GUI Ambition](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_gui_ambition.lua)
+
+[GUI GreenTest](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_gui_green_test.lua)
+
 ## AMB.UI.GUI.DrawFrame( vguiParent, wSize, hSize, xPos, yPos, sTitle, bMakePopup, bDraggable, bShowBtns, fPaint )
 Создаёт DFrame, по умолчанию аргументы: nil, 0, 0, 0, 0, '', true, false, false, nil. Возвращает созданный DFrame.
 
