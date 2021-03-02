@@ -67,5 +67,8 @@
 ## AMB.UI.GUI.DrawTextEntry( vguiParent, wSize, hSize, xPos, yPos, sFont, cColorText, sValue, cColorTextPlaceholder, sPlaceholder, bMultiline, bOnlyNumber )
 Создаёт DTextEntry, по умолчанию аргументы: nil, 0, 0, 0, 0, 'Default', C.ABS_BLACK, '', C.AMB_GRAY, '', false, false. Возвращает созданный DTextEntry.
 
+## AMB.UI.GUI.DrawColorMixer( vguiParent, wSize, hSize, xPos, yPos, cDefaultColor, bSetPalette, bSetWangs, bSetAlphaBar )
+Создаёт DColorMixer, по умолчанию аргументы: nil, 0, 0, 0, 0, C.ABS_BLACK, true, true, false. Возвращает созданный DColorMixer.
+
 ## AMB.UI.GUI.OnCursorButton( vguiButton, fOnCursorEntered, fOnCursorExited )
 Выполняет функцию fOnCursorEntered, когда игрок наводится курсором на vguiButton и выполняет fOnCursorExited, когда отводит. Возвращает vguiButton.
