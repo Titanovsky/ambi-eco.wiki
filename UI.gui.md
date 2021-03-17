@@ -12,9 +12,9 @@
 
 [GUI SDK](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_a_gui_sdk.lua)
 
-[GUI Ambition](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_gui_ambition.lua)
+[GUI Ambition](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/custom/cl_gui_ambition.lua)
 
-[GUI GreenTest](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_gui_green_test.lua)
+[GUI GreenTest](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/custom/cl_gui_green_test.lua)
 
 ## AMB.UI.GUI.Draw( sVGUIType, vguiParent )
 Создаёт панель sVGUIType типа. По умолчанию аргументы: 'DFrame', nil. Возвращает созданную панель.
