@@ -10,7 +10,7 @@
 
 [Full Tree](https://github.com/Titanovsky/architecture-of-ambition/tree/master/garrysmod/addons/kernel/lua/libs/ui/gui)
 
-[GUI SDK](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_a_gui_sdk.lua)
+[GUI SDK](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/cl_gui_sdk.lua)
 
 [GUI Ambition](https://github.com/Titanovsky/architecture-of-ambition/blob/master/garrysmod/addons/kernel/lua/libs/ui/gui/custom/cl_gui_ambition.lua)
 
