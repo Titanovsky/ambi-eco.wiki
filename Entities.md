@@ -12,7 +12,7 @@
 **SHARED** Возвращает таблицу кастомных Оружий
 
 ## AMB.Entities.Initialize( eObj, sModel, sMat, cColor, nUseType, nRenderMode, bDropToFloor )
-**SERVER** Инициализирует кастомную Entity/NPC, этот метод нужно вызвать внутри ENT:Initialize(). Возвращает eObj. Аргументы по умолчанию: nil, 'models/props_c17/chair02a.mdl', '', C.ABS_WHITE, SIMPLE_USE, RENDERMODE_NORMAL, nil
+**SERVER** Инициализирует кастомную Entity/NPC, этот метод нужно вызвать внутри ENT:Initialize(). Возвращает eObj. Аргументы по умолчанию: nil, nil, '', C.ABS_WHITE, SIMPLE_USE, RENDERMODE_NORMAL, nil
 
 ## AMB.Entities.Physics( eObj, nMoveType, nPhysicInit, nCollisionGroup, bEnableMotion, bWake, bSleep )
 **SERVER** Вызывает необходимые методы для регистраций физики у кастомной Entity/NPC, этот метод нужно вызвать внутри ENT:Initialize() после метода AMB.Entities.Initialize(). При bEnableMotion вызывается метод self:Wake(). Возвращает **GetPhysicsObject()** у eObj. Аргументы по умолчанию: nil, MOVETYPE_VPHYSICS, SOLID_VPHYSICS, COLLISION_GROUP_NONE, nil, nil, nil
